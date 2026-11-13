@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+.venv-py38/
+venv/
+
+# Dataset files
+data/*.pkl
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs and generated outputs
+logs/
+outputs/
+results/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
